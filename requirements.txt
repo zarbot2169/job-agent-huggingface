@@ -1,4 +1,4 @@
 streamlit
 requests
-supabase-py
 pandas
+supabase==2.4.3  # نسخه ثابت برای جلوگیری از مشکل
